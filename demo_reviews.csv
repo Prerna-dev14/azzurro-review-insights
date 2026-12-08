@@ -1,0 +1,5 @@
+property,review_date,rating,title,positive_text,negative_text,reviewer_country,room_type,stay_month,source,source_review_id
+Olympic Hotel Paddington,2026-12-08,8.4,A comfortable stay,The room was spotless and the bed was comfortable,A little street noise late at night,United Kingdom,Queen room,December,synthetic_demo,demo-001
+Potts Point,2026-12-07,8.8,Great location,Friendly receptionist and easy check-in close to the station,The shower pressure could be better,Australia,Double room,December,synthetic_demo,demo-002
+Central Sydney,2026-12-06,7.6,Good for a short visit,Good value and a clean shared kitchen,Room felt small for two bags,New Zealand,Studio,December,synthetic_demo,demo-003
+Darling Harbour,2026-12-05,8.2,Would stay again,Helpful staff quiet room and convenient transport,Wi-Fi was slow in the evening,Singapore,Twin room,December,synthetic_demo,demo-004
